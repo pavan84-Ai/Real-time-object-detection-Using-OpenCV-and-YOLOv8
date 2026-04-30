@@ -1,0 +1,30 @@
+# Large model files
+*.pt
+*.pth
+*.onnx
+*.h5
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+.directory
+Thumbs.db
+desktop.ini
+
+# Project specific
+.RData
+.Rhistory
